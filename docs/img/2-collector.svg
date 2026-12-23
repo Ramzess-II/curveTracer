@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 560" font-family="Segoe UI, Arial, sans-serif"><defs><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#111"/></marker></defs><rect width="1060" height="560" fill="#fff"/><text x="530.0" y="26" font-size="17" text-anchor="middle" fill="#111" font-weight="600">Лист Collector: усилитель напряжения коллектора</text>
+<circle cx="120" cy="200" r="4" fill="#fff" stroke="#36c" stroke-width="2"/>
+<text x="111" y="204" font-size="13" text-anchor="end" fill="#036" font-weight="600">DAC_OUT0</text>
+<polyline points="124,200 150,200" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="150,200 160,200" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="190,200 200,200" fill="none" stroke="#111" stroke-width="1.5"/>
+<rect x="160" y="194" width="30" height="12" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="175" y="189" font-size="12" text-anchor="middle" fill="#111">R1 5.62k 0.1%</text>
+<polyline points="200,200 270,200" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="120" cy="260" r="4" fill="#fff" stroke="#36c" stroke-width="2"/>
+<text x="111" y="264" font-size="13" text-anchor="end" fill="#036" font-weight="600">VREF_N −2.5 В</text>
+<polyline points="124,260 150,260" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="150,260 160,260" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="190,260 200,260" fill="none" stroke="#111" stroke-width="1.5"/>
+<rect x="160" y="254" width="30" height="12" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="175" y="249" font-size="12" text-anchor="middle" fill="#111">R2 2×5.62k</text>
+<polyline points="200,260 230,260 230,200" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="230" cy="200" r="3.2" fill="#111"/>
+<path d="M270,185.0 L270,245.0 L340,215 Z" fill="#fff8e1" stroke="#111" stroke-width="1.5"/>
+<text x="276" y="205" font-size="15" text-anchor="start" fill="#111">−</text>
+<text x="276" y="235" font-size="15" text-anchor="start" fill="#111">+</text>
+<text x="308" y="255" font-size="12" text-anchor="middle" fill="#111">OPA454</text>
+<polyline points="270,230 250,230 250,290" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="250,290 250,300" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="241,300 259,300" fill="none" stroke="#111" stroke-width="1.8"/>
+<polyline points="244,304 256,304" fill="none" stroke="#111" stroke-width="1.8"/>
+<polyline points="247.5,308 252.5,308" fill="none" stroke="#111" stroke-width="1.8"/>
+<circle cx="305" cy="330" r="4" fill="#fff" stroke="#36c" stroke-width="2"/>
+<text x="314" y="334" font-size="13" text-anchor="start" fill="#036" font-weight="600">COLL_EN → E/D (вывод 8)</text>
+<polyline points="340,215 400,215" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="400,215 410,215" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="440,215 450,215" fill="none" stroke="#111" stroke-width="1.5"/>
+<rect x="410" y="209" width="30" height="12" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="425" y="204" font-size="12" text-anchor="middle" fill="#111">R4 47</text>
+<polyline points="450,215 480,215" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="480" cy="215" r="3.2" fill="#111"/>
+<polyline points="480,215 480,140 540,140" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="480,215 480,330 540,330" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="562" cy="140" r="20" fill="#fff" stroke="#111"/>
+<polyline points="540,140 554,140" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="554,128 554,152" fill="none" stroke="#111" stroke-width="3"/>
+<polyline points="554,135 570,125 570,110" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="554,145 570,155 570,170" fill="none" stroke="#111" stroke-width="1.5"/>
+<path d="M569,154.5 l-9,-1 l4.5,-7 Z" fill="#111"/>
+<text x="588" y="162" font-size="12" text-anchor="start" fill="#111">Q1 TIP142</text>
+<circle cx="562" cy="330" r="20" fill="#fff" stroke="#111"/>
+<polyline points="540,330 554,330" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="554,318 554,342" fill="none" stroke="#111" stroke-width="3"/>
+<polyline points="554,325 570,315 570,300" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="554,335 570,345 570,360" fill="none" stroke="#111" stroke-width="1.5"/>
+<path d="M557,324 l9,-1.5 l-4.8,-6.5 Z" fill="#111"/>
+<text x="588" y="352" font-size="12" text-anchor="start" fill="#111">Q2 TIP147</text>
+<polyline points="559,90 581,90" fill="none" stroke="#111" stroke-width="2"/>
+<text x="570" y="84" font-size="12" text-anchor="middle" fill="#b00">+28 В</text>
+<polyline points="570,90 570,110" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="559,385 581,385" fill="none" stroke="#111" stroke-width="2"/>
+<text x="570" y="401" font-size="12" text-anchor="middle" fill="#b00">−28 В</text>
+<polyline points="570,360 570,385" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="570,170 570,180" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="570,210 570,220" fill="none" stroke="#111" stroke-width="1.5"/>
+<rect x="564" y="180" width="12" height="30" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="581" y="199" font-size="12" text-anchor="start" fill="#111">R5 0.15 2W</text>
+<polyline points="570,250 570,260" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="570,290 570,300" fill="none" stroke="#111" stroke-width="1.5"/>
+<rect x="564" y="260" width="12" height="30" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="581" y="279" font-size="12" text-anchor="start" fill="#111">R6 0.15 2W</text>
+<polyline points="570,220 570,250" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="570" cy="235" r="3.2" fill="#111"/>
+<circle cx="480" cy="235" r="3.2" fill="#111"/>
+<polyline points="480,235 495,235" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="495,235 505,235" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="535,235 545,235" fill="none" stroke="#111" stroke-width="1.5"/>
+<rect x="505" y="229" width="30" height="12" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="520" y="224" font-size="12" text-anchor="middle" fill="#111">R7 1k</text>
+<polyline points="545,235 570,235" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="570,235 860,235" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="864" cy="235" r="4" fill="#fff" stroke="#36c" stroke-width="2"/>
+<text x="873" y="239" font-size="13" text-anchor="start" fill="#036" font-weight="600">COLLECTOR (сила)</text>
+<rect x="680" y="95" width="200" height="60" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
+<text x="780.0" y="121.0" font-size="13" text-anchor="middle" fill="#111" font-weight="600">Q3 BCP54, Q4 BCP53</text>
+<text x="780.0" y="138.0" font-size="12" text-anchor="middle" fill="#111">ограничение ≈ 3.3–4.3 А</text>
+<polyline points="680,125 625,125 625,180 570,180" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="890" y="122" font-size="12" text-anchor="start" fill="#111">Б–Э на R5/R6,</text>
+<text x="890" y="138" font-size="12" text-anchor="start" fill="#111">К на базы Q1/Q2</text>
+<circle cx="800" cy="235" r="3.2" fill="#111"/>
+<polyline points="800,235 800,245" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="800,275 800,285" fill="none" stroke="#111" stroke-width="1.5"/>
+<rect x="794" y="245" width="12" height="30" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="811" y="264" font-size="12" text-anchor="start" fill="#111">R8 1k</text>
+<polyline points="800,285 800,460" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="800" cy="300" r="3.2" fill="#111"/>
+<polyline points="800,300 860,300" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="864" cy="300" r="4" fill="#fff" stroke="#36c" stroke-width="2"/>
+<text x="873" y="304" font-size="13" text-anchor="start" fill="#036" font-weight="600">C_SENSE (измерение)</text>
+<polyline points="800,460 500,460" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="450,460 460,460" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="490,460 500,460" fill="none" stroke="#111" stroke-width="1.5"/>
+<rect x="460" y="454" width="30" height="12" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="475" y="449" font-size="12" text-anchor="middle" fill="#111">R3 100k 0.1%</text>
+<polyline points="450,460 230,460 230,260" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="230" cy="260" r="3.2" fill="#111"/>
+<circle cx="420" cy="460" r="3.2" fill="#111"/>
+<polyline points="420,460 420,505 450,505" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="450,505 472,505" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="478,505 500,505" fill="none" stroke="#111" stroke-width="1.5"/>
+<polyline points="472,496 472,514" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="478,496 478,514" fill="none" stroke="#111" stroke-width="2"/>
+<text x="475" y="492" font-size="12" text-anchor="middle" fill="#111">C1 10p C0G</text>
+<polyline points="500,505 530,505 530,460" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="530" cy="460" r="3.2" fill="#111"/>
+<text x="530" y="545" font-size="13" text-anchor="middle" fill="#111">Uк = −100k · (Uцап/5.62k − 2.5/11.24k), то есть ±22 В, ноль при середине шкалы ЦАП</text></svg>
