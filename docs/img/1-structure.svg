@@ -1,35 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" font-family="Segoe UI, Arial, sans-serif"><defs><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#111"/></marker></defs><rect width="1120" height="640" fill="#fff"/><text x="560.0" y="26" font-size="17" text-anchor="middle" fill="#111" font-weight="600">Характериограф: структурная схема v0.1</text>
-<rect x="30" y="60" width="130" height="60" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
-<text x="95.0" y="86.0" font-size="13" text-anchor="middle" fill="#111" font-weight="600">Вход 12–24 В</text>
-<text x="95.0" y="103.0" font-size="12" text-anchor="middle" fill="#111">внешний БП</text>
-<rect x="200" y="60" width="150" height="60" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
-<text x="275.0" y="86.0" font-size="13" text-anchor="middle" fill="#111" font-weight="600">TPS26600</text>
-<text x="275.0" y="103.0" font-size="12" text-anchor="middle" fill="#111">защита, 2.2 А</text>
-<rect x="400" y="50" width="170" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
-<text x="485.0" y="76.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">XL6019: +28 В</text>
-<rect x="400" y="104" width="170" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
-<text x="485.0" y="130.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">TPS54560: −28 В</text>
-<rect x="400" y="158" width="170" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
-<text x="485.0" y="184.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">TPS54202: +5 В</text>
-<rect x="620" y="50" width="200" height="98" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
-<text x="720.0" y="86.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">2×2200 мкФ</text>
-<text x="720.0" y="103.5" font-size="12" text-anchor="middle" fill="#111">запас энергии</text>
-<text x="720.0" y="120.5" font-size="12" text-anchor="middle" fill="#111">на импульс 3 А</text>
-<rect x="620" y="158" width="200" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
-<text x="720.0" y="184.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">+3.3 В, +3.3 В аналог.</text>
-<rect x="870" y="50" width="210" height="98" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
-<text x="975.0" y="95.0" font-size="13" text-anchor="middle" fill="#111" font-weight="600">LM317 / LM337</text>
-<text x="975.0" y="112.0" font-size="12" text-anchor="middle" fill="#111">±15 В для ОУ</text>
-<polyline points="160,90 200,90" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
-<polyline points="350,90 375,90" fill="none" stroke="#111" stroke-width="1.5"/>
-<polyline points="375,72 375,180" fill="none" stroke="#111" stroke-width="1.5"/>
-<polyline points="375,72 400,72" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
-<polyline points="375,126 400,126" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
-<polyline points="375,180 400,180" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
-<polyline points="570,72 620,72" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
-<polyline points="570,126 620,126" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
-<polyline points="570,180 620,180" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
-<polyline points="820,99 870,99" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" font-family="Segoe UI, Arial, sans-serif"><defs><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#111"/></marker></defs><rect width="1120" height="640" fill="#fff"/><text x="560.0" y="26" font-size="17" text-anchor="middle" fill="#111" font-weight="600">Характериограф: структурная схема v0.2</text>
+<rect x="30" y="50" width="130" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
+<text x="95.0" y="76.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">Блок 1, 24 В</text>
+<rect x="30" y="158" width="130" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
+<text x="95.0" y="184.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">Блок 2, 24 В</text>
+<rect x="200" y="50" width="150" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
+<text x="275.0" y="76.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">TPS26600, 0.9 А</text>
+<rect x="200" y="158" width="150" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
+<text x="275.0" y="184.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">TPS26600, 0.9 А</text>
+<rect x="410" y="50" width="170" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
+<text x="495.0" y="76.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">+24 В, 2200 мкФ</text>
+<rect x="410" y="104" width="170" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
+<text x="495.0" y="130.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">Средняя точка = GND</text>
+<rect x="410" y="158" width="170" height="44" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
+<text x="495.0" y="184.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">−24 В, 2200 мкФ</text>
+<polyline points="160,72 200,72" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<polyline points="160,180 200,180" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<polyline points="350,72 410,72" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<polyline points="350,180 380,180 380,126 410,126" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<polyline points="95,94 95,126 380,126" fill="none" stroke="#111" stroke-width="1.5"/>
+<circle cx="380" cy="126" r="3.2" fill="#111"/>
+<text x="103" y="114" font-size="12" text-anchor="start" fill="#111">минус блока 1</text>
+<text x="103" y="222" font-size="12" text-anchor="start" fill="#111">минус блока 2</text>
+<polyline points="95,202 95,230 495,230 495,202" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<rect x="640" y="50" width="190" height="44" rx="6" fill="#eef3fb" stroke="#36c" stroke-width="1.4"/>
+<text x="735.0" y="76.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">TPS54560: +5 В</text>
+<rect x="880" y="50" width="210" height="44" rx="6" fill="#eef3fb" stroke="#36c" stroke-width="1.4"/>
+<text x="985.0" y="76.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">+3.3 В, +3.3 В аналог.</text>
+<rect x="640" y="130" width="190" height="72" rx="6" fill="#eef3fb" stroke="#36c" stroke-width="1.4"/>
+<text x="735.0" y="162.0" font-size="13" text-anchor="middle" fill="#111" font-weight="600">LM317 / LM337</text>
+<text x="735.0" y="179.0" font-size="12" text-anchor="middle" fill="#111">±15 В для ОУ</text>
+<polyline points="580,72 640,72" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<polyline points="830,72 880,72" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<polyline points="610,72 610,150 640,150" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
+<circle cx="610" cy="72" r="3.2" fill="#111"/>
+<polyline points="580,180 640,180" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
 <rect x="30" y="270" width="170" height="90" rx="6" fill="#ecf8ee" stroke="#2a7" stroke-width="1.4"/>
 <text x="115.0" y="302.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">ILI9341 + тач</text>
 <text x="115.0" y="319.5" font-size="12" text-anchor="middle" fill="#111">SPI1</text>
@@ -58,7 +62,7 @@
 <text x="480" y="465" font-size="12" text-anchor="middle" fill="#111">SPI2</text>
 <rect x="740" y="230" width="180" height="60" rx="6" fill="#eef3fb" stroke="#36c" stroke-width="1.4"/>
 <text x="830.0" y="256.0" font-size="13" text-anchor="middle" fill="#111" font-weight="600">Усилитель коллектора</text>
-<text x="830.0" y="273.0" font-size="12" text-anchor="middle" fill="#111">±20 В, 3 А</text>
+<text x="830.0" y="273.0" font-size="12" text-anchor="middle" fill="#111">3 А имп., 0.5 А пост.</text>
 <rect x="740" y="310" width="180" height="74" rx="6" fill="#eef3fb" stroke="#36c" stroke-width="1.4"/>
 <text x="830.0" y="334.5" font-size="13" text-anchor="middle" fill="#111" font-weight="600">Источник базы</text>
 <text x="830.0" y="351.5" font-size="12" text-anchor="middle" fill="#111">±1 мА / ±100 мА</text>
@@ -89,4 +93,4 @@
 <polyline points="960,475 900,475" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
 <polyline points="740,475 670,475" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
 <polyline points="830,384 830,430" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#m)"/>
-<text x="560" y="590" font-size="14" text-anchor="middle" fill="#111">Эмиттер всегда у земли. Полярность NPN/PNP меняется знаком напряжений, без переключателей. Ток идёт короткими импульсами.</text></svg>
+<text x="560" y="590" font-size="14" text-anchor="middle" fill="#111">Эмиттер всегда у земли. Полярность NPN/PNP меняется знаком напряжений, без переключателей. До 3 А импульсами, до 0.5 А постоянно.</text></svg>

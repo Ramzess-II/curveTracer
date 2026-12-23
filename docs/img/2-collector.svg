@@ -51,10 +51,10 @@
 <path d="M557,324 l9,-1.5 l-4.8,-6.5 Z" fill="#111"/>
 <text x="588" y="352" font-size="12" text-anchor="start" fill="#111">Q2 TIP147</text>
 <polyline points="559,90 581,90" fill="none" stroke="#111" stroke-width="2"/>
-<text x="570" y="84" font-size="12" text-anchor="middle" fill="#b00">+28 В</text>
+<text x="570" y="84" font-size="12" text-anchor="middle" fill="#b00">+24 В</text>
 <polyline points="570,90 570,110" fill="none" stroke="#111" stroke-width="1.5"/>
 <polyline points="559,385 581,385" fill="none" stroke="#111" stroke-width="2"/>
-<text x="570" y="401" font-size="12" text-anchor="middle" fill="#b00">−28 В</text>
+<text x="570" y="401" font-size="12" text-anchor="middle" fill="#b00">−24 В</text>
 <polyline points="570,360 570,385" fill="none" stroke="#111" stroke-width="1.5"/>
 <polyline points="570,170 570,180" fill="none" stroke="#111" stroke-width="1.5"/>
 <polyline points="570,210 570,220" fill="none" stroke="#111" stroke-width="1.5"/>
@@ -79,7 +79,7 @@
 <rect x="680" y="95" width="200" height="60" rx="6" fill="#fdeeee" stroke="#c33" stroke-width="1.4"/>
 <text x="780.0" y="121.0" font-size="13" text-anchor="middle" fill="#111" font-weight="600">Q3 BCP54, Q4 BCP53</text>
 <text x="780.0" y="138.0" font-size="12" text-anchor="middle" fill="#111">ограничение ≈ 3.3–4.3 А</text>
-<polyline points="680,125 625,125 625,180 570,180" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="5 4"/>
+<polyline points="680,125 665,125 665,180 570,180" fill="none" stroke="#111" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text x="890" y="122" font-size="12" text-anchor="start" fill="#111">Б–Э на R5/R6,</text>
 <text x="890" y="138" font-size="12" text-anchor="start" fill="#111">К на базы Q1/Q2</text>
 <circle cx="800" cy="235" r="3.2" fill="#111"/>
